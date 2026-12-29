@@ -2,12 +2,12 @@
 #SBATCH --job-name=c10_confirm
 #SBATCH --output=logs/cifar10_confirm_%A_%a.out
 #SBATCH --error=logs/cifar10_confirm_%A_%a.err
-#SBATCH --array=23-23%1
+#SBATCH --array=0-23%1
 #SBATCH --time=168:00:00
 #SBATCH --cpus-per-task=8
 #SBATCH --mem=32G
 #SBATCH --partition=ps
-#SBATCH --exclude=antenna2
+#SBATCH --exclude=antenna[1-3],xailab
 #SBATCH --gres=gpu:1
 
 set -euo pipefail
