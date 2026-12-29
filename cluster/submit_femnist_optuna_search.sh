@@ -7,7 +7,7 @@
 #SBATCH --cpus-per-task=4
 #SBATCH --mem=128G
 #SBATCH --partition=ps
-#SBATCH --exclude=antenna[1-3],xailab
+#SBATCH --exclude=antenna[1-3],xailab,cowansville,speed-19
 #SBATCH --gres=gpu:1
 
 set -euo pipefail
